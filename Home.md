@@ -9,6 +9,7 @@ Mostly the brainstorming and idea crafting phase. We are still coming up with co
 - Logo 
 
 
+
 # Weekly Meeting Notes #2 9/30/22
 ## Notes: 
 Type notes here
