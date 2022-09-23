@@ -6,7 +6,8 @@ Mostly the brainstorming and idea crafting phase. We are still coming up with co
 - Database to store all members
 - Attendance sheet 
 - Drop-down list to organize club information neatly
-- Logo </br>
+- Logo 
+
 
 # Weekly Meeting Notes #2 9/30/22
 ## Notes: 
