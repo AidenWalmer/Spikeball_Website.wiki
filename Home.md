@@ -17,3 +17,13 @@ Type notes here
 -
 -
 -
+
+# Weekly Meeting Notes #2 10/07/22
+## Notes: 
+Type notes here
+## Website Needs:
+-
+-
+-
+-
+-
