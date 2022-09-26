@@ -2,13 +2,13 @@
 ## Notes: 
 Mostly the brainstorming and idea crafting phase. We are still coming up with concrete plans before actually coding everything out. 
 However, we did simply create the 3 files needed for our webpage (html, css, js).
+Kanban Link: https://github.com/users/AidenWalmer/projects/2/views/1
 ## Website Needs:
 - Home page
 - Database to store all members
 - Attendance sheet 
 - Drop-down list to organize club information neatly
 - Logo 
-Kanban Link: https://github.com/users/AidenWalmer/projects/2/views/1
 
 # Weekly Meeting Notes #2 9/30/22
 ## Notes: 
