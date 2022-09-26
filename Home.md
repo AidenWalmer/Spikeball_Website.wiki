@@ -8,6 +8,7 @@ However, we did simply create the 3 files needed for our webpage (html, css, js)
 - Attendance sheet 
 - Drop-down list to organize club information neatly
 - Logo 
+Kanban Link: https://github.com/users/AidenWalmer/projects/2/views/1
 
 # Weekly Meeting Notes #2 9/30/22
 ## Notes: 
