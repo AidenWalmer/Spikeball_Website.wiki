@@ -2,6 +2,7 @@
 ## Notes: 
 Mostly the brainstorming and idea crafting phase. We are still coming up with concrete plans before actually coding everything out. 
 However, we did simply create the 3 files needed for our webpage (html, css, js). <br>
+<br> 
 Kanban Link: https://github.com/users/AidenWalmer/projects/2/views/1
 ## Website Needs:
 - Home page
