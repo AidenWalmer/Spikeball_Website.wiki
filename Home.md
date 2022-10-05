@@ -32,6 +32,16 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 -Create Spikeball Club logo
 -Database for member information
 
+# Weekly Meeting Notes #4 10/5/22
+## Notes: 
+
+## Website Needs:
+- 
+- 
+- 
+- 
+- 
+
 # Weekly Meeting Notes #5 10/5/22
 ## Notes: 
 
@@ -73,16 +83,6 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 - 
 
 # Weekly Meeting Notes #9 10/5/22
-## Notes: 
-
-## Website Needs:
-- 
-- 
-- 
-- 
-- 
-
-# Weekly Meeting Notes #10 10/5/22
 ## Notes: 
 
 ## Website Needs:
