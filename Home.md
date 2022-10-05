@@ -21,7 +21,7 @@ Still planning how we want the website to look such as styling and how to layout
 - better logo 
 - Attendance sheet
 
-# Weekly Meeting Notes #3 10/07/22
+# Weekly Meeting Notes #3 10/05/22
 ## Notes: 
 Finalized the HTML and styling for the main and login pages. Now we are headstrong in completing the HTML and styling for the other two pages (How to Play and Members List).
 ## Website Needs:
@@ -31,3 +31,63 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 -Utilize a flexbox for a mobile-friendly environment
 -Create Spikeball Club logo
 -Database for member information
+
+# Weekly Meeting Notes #5 10/5/22
+## Notes: 
+
+## Website Needs:
+- 
+- 
+- 
+- 
+- 
+
+# Weekly Meeting Notes #6 10/5/22
+## Notes: 
+
+## Website Needs:
+- 
+- 
+- 
+- 
+- 
+
+# Weekly Meeting Notes #7 10/5/22
+## Notes: 
+
+## Website Needs:
+- 
+- 
+- 
+- 
+- 
+
+# Weekly Meeting Notes #8 10/5/22
+## Notes: 
+
+## Website Needs:
+- 
+- 
+- 
+- 
+- 
+
+# Weekly Meeting Notes #9 10/5/22
+## Notes: 
+
+## Website Needs:
+- 
+- 
+- 
+- 
+- 
+
+# Weekly Meeting Notes #10 10/5/22
+## Notes: 
+
+## Website Needs:
+- 
+- 
+- 
+- 
+- 
