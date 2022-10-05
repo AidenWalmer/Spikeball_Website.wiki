@@ -13,21 +13,20 @@ Kanban Link: https://github.com/users/AidenWalmer/projects/2/views/1
 
 # Weekly Meeting Notes #2 9/30/22
 ## Notes: 
-Still planning how we want the website to look such as styling and how to layout the site information most efficiently. Found some basic images to use for our site and pushed some initial html and css for basic look.
-Type notes here
+Still planning how we want the website to look such as styling and how to layout the site information most efficiently. We found some basic images for our site and pushed some initial html and css for a basic look.
 ## Website Needs:
 - Home page html editing and css styling
 - database for information
 - dropdown menu with links to other club pages
-- better logo (maybe spikeball cursor)
+- better logo 
 - Attendance sheet
 
 # Weekly Meeting Notes #3 10/07/22
-## Notes: 
-Type notes here
+## Notes: Finalized the HTML and styling for the main and login pages. Now we are headstrong in completing the HTML and styling for the other two pages (How to Play and Members List).
 ## Website Needs:
--
--
--
--
--
+-How to Play page, with videos of us describing the rules 
+-Members List page, with a search bar to easily maneuver the page
+-Admin login from the login page, allowing for editing the database
+-Utilize a flexbox for a mobile-friendly environment
+-Create Spikeball Club logo
+-Database for member information
