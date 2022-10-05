@@ -22,7 +22,8 @@ Still planning how we want the website to look such as styling and how to layout
 - Attendance sheet
 
 # Weekly Meeting Notes #3 10/07/22
-## Notes: Finalized the HTML and styling for the main and login pages. Now we are headstrong in completing the HTML and styling for the other two pages (How to Play and Members List).
+## Notes: 
+Finalized the HTML and styling for the main and login pages. Now we are headstrong in completing the HTML and styling for the other two pages (How to Play and Members List).
 ## Website Needs:
 -How to Play page, with videos of us describing the rules 
 -Members List page, with a search bar to easily maneuver the page
