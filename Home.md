@@ -25,12 +25,12 @@ Still planning how we want the website to look such as styling and how to layout
 ## Notes: 
 Finalized the HTML and styling for the main and login pages. Now we are headstrong in completing the HTML and styling for the other two pages (How to Play and Members List).
 ## Website Needs:
--How to Play page, with videos of us describing the rules 
--Members List page, with a search bar to easily maneuver the page
--Admin login from the login page, allowing for editing the database
--Utilize a flexbox for a mobile-friendly environment
--Create Spikeball Club logo
--Database for member information
+- How to Play page, with videos of us describing the rules 
+- Members List page, with a search bar to easily maneuver the page
+- Admin login from the login page, allowing for editing the database
+- Utilize a flexbox for a mobile-friendly environment
+- Create Spikeball Club logo
+- Database for member information
 
 # Weekly Meeting Notes #4 10/5/22
 ## Notes: 
