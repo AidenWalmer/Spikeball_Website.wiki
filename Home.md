@@ -23,9 +23,8 @@ Still planning how we want the website to look such as styling and how to layout
 
 # Weekly Meeting Notes #3 10/05/22
 ## Notes: 
-Finalized the HTML and styling for the main and login pages. Now we are headstrong in completing the HTML and styling for the other two pages (How to Play and Members List).
+Finalized the HTML and styling for the main and login pages. Now we are headstrong in completing the HTML and styling for the Members List page.
 ## Website Needs:
-- How to Play page, with videos of us describing the rules 
 - Members List page, with a search bar to easily maneuver the page
 - Admin login from the login page, allowing for editing the database
 - Utilize a flexbox for a mobile-friendly environment
