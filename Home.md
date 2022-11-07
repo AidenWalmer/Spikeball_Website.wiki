@@ -21,7 +21,7 @@ Still planning how we want the website to look such as styling and how to layout
 - better logo 
 - Attendance sheet
 
-# Weekly Meeting Notes #3 10/05/22
+# Weekly Meeting Notes #3 10/5/22
 ## Notes: 
 Finalized the HTML and styling for the main and login pages. Now we are headstrong in completing the HTML and styling for the Members List page.
 ## Website Needs:
@@ -31,7 +31,42 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 - Create Spikeball Club logo
 - Database for member information
 
-# Weekly Meeting Notes #4 10/5/22
+# Weekly Meeting Notes #4 10/14/22
+## Notes: 
+Created the HTML, CSS, and basic js for Member Login, need to make it more secure in the future
+## Website Needs:
+- Search bar to maneuver the page easily
+- Admin login from the login page, allowing for editing the database (add, remove)
+- Utilize a flexbox for a mobile-friendly environment
+- Create Spikeball Club logo
+- Database for member information
+
+# Weekly Meeting Notes #5 10/21/22
+## Notes: 
+Created the HTML and styling for the Members List page, finalized webpage connection (via links), and created a Spikeball Club Logo
+## Website Needs:
+- Search bar to maneuver the page easily
+- Admin login from the login page, allowing for editing the database (add, remove)
+- Utilize a flexbox for a mobile-friendly environment
+- Database for member information
+
+# Weekly Meeting Notes #6 10/28/22
+## Notes: 
+Made the website mobile-friendly by reducing the max-size of the page when the window is shrunken/minimized
+## Website Needs:
+- Search bar to maneuver the page easily
+- Admin login from the login page, allowing for editing the database (add, remove)
+- Database for member information
+
+# Weekly Meeting Notes #7 11/4/22
+## Notes: 
+Working on creating a database and storing all the current club members
+## Website Needs:
+- Search bar to maneuver the page easily
+- Admin login from the login page, allowing for editing the database (add, remove)
+- Database for member information
+
+# Weekly Meeting Notes #8 11/11/22
 ## Notes: 
 
 ## Website Needs:
@@ -41,7 +76,7 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 - 
 - 
 
-# Weekly Meeting Notes #5 10/5/22
+# Weekly Meeting Notes #9 11/11/22
 ## Notes: 
 
 ## Website Needs:
@@ -51,7 +86,7 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 - 
 - 
 
-# Weekly Meeting Notes #6 10/5/22
+# Weekly Meeting Notes #10 11/11/22
 ## Notes: 
 
 ## Website Needs:
@@ -61,7 +96,7 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 - 
 - 
 
-# Weekly Meeting Notes #7 10/5/22
+# Weekly Meeting Notes #11 11/11/22
 ## Notes: 
 
 ## Website Needs:
@@ -71,7 +106,7 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 - 
 - 
 
-# Weekly Meeting Notes #8 10/5/22
+# Weekly Meeting Notes #12 11/11/22
 ## Notes: 
 
 ## Website Needs:
@@ -81,7 +116,7 @@ Finalized the HTML and styling for the main and login pages. Now we are headstro
 - 
 - 
 
-# Weekly Meeting Notes #9 10/5/22
+# Weekly Meeting Notes #13 11/11/22
 ## Notes: 
 
 ## Website Needs:
